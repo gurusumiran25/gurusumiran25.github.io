@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M Guru Sumiran | Business Analyst Portfolio</title>
+<meta name="description" content="Business Analyst portfolio of M Guru Sumiran: healthcare KPI reporting, Jira requirements, UAT, SQL, Power BI and the live PulseForge analytics project.">
+<meta property="og:title" content="M Guru Sumiran | Business Analyst Portfolio">
+<meta property="og:description" content="Requirements, UAT, SQL and Power BI work, plus a live analytics project.">
+<style>
+:root{
+  --bg:#f5f7f9; --surface:#ffffff; --ink:#15202b; --muted:#506070; --line:#d9e0e6;
+  --brand:#0f5f63; --brand-ink:#ffffff; --pass:#17714a; --pass-bg:#e4f4ec; --fail:#9a3412; --fail-bg:#fdebdd;
+  --serif:Charter,"Bitstream Charter","Sitka Text",Cambria,Georgia,serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0f161c; --surface:#17212a; --ink:#e8eef3; --muted:#9fb0bf; --line:#2a3744;
+  --brand:#5cc4c4; --brand-ink:#08262a; --pass:#6fd6a3; --pass-bg:#173528; --fail:#f2a46d; --fail-bg:#3a2415;}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);-webkit-text-size-adjust:100%}
+a{color:var(--brand)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+.wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+header.top{border-bottom:1px solid var(--line);background:var(--surface)}
+header.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding-top:14px;padding-bottom:14px}
+.brand{font-family:var(--serif);font-weight:700;text-decoration:none;color:var(--ink)}
+nav a{margin-left:16px;text-decoration:none;color:var(--muted);font-size:15px}
+nav a:hover{color:var(--brand)}
+h1,h2,h3{font-family:var(--serif);line-height:1.2;margin:0}
+h1{font-size:clamp(2rem,5vw,3.2rem)}
+h2{font-size:1.7rem;margin-bottom:6px}
+h3{font-size:1.2rem;margin-bottom:6px}
+section{padding:46px 0 10px}
+.lead{color:var(--muted);max-width:62ch;margin:6px 0 22px}
+.hero{padding:44px 0 28px;display:grid;gap:30px;grid-template-columns:1.1fr 1fr;align-items:center}
+.hero p{max-width:52ch;color:var(--muted);font-size:1.08rem}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.btn{display:inline-block;padding:10px 18px;border-radius:6px;text-decoration:none;font-weight:600;border:1px solid var(--brand)}
+.btn.primary{background:var(--brand);color:var(--brand-ink)}
+.btn.ghost{color:var(--brand)}
+.check{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:18px}
+.check h2{font-size:1.05rem;font-family:var(--sans);font-weight:700}
+.check small{color:var(--muted);display:block;margin-bottom:10px}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600}
+.tag{display:inline-block;padding:2px 9px;border-radius:99px;font-size:13px;font-weight:600}
+.tag.pass{background:var(--pass-bg);color:var(--pass)}
+.tag.fail{background:var(--fail-bg);color:var(--fail)}
+.stats{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 0}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 16px}
+.stat b{display:block;font-family:var(--serif);font-size:1.4rem}
+.stat span{color:var(--muted);font-size:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:22px;margin-bottom:18px}
+.card p{margin:8px 0}
+.card ul{margin:8px 0 8px 20px;padding:0}
+.card li{margin:4px 0}
+.meta{color:var(--muted);font-size:14.5px;margin:0 0 8px}
+.links{display:flex;flex-wrap:wrap;gap:14px;margin-top:12px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.kpis{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}
+.kpis div{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:8px 14px}
+.kpis b{display:block;font-family:var(--serif);font-size:1.25rem}
+.pill{display:inline-block;background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:3px 12px;margin:3px 4px 3px 0;font-size:14px}
+footer{margin-top:50px;border-top:1px solid var(--line);background:var(--surface);padding:30px 0}
+@media (max-width:760px){.hero{grid-template-columns:1fr}nav a{margin:0 12px 0 0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">M Guru Sumiran</a>
+    <nav aria-label="Sections">
+      <a href="#work-sample">UAT sample</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="wrap">
+
+  <div class="hero">
+    <div>
+      <h1>Business Analyst who turns requirements into reports teams can trust</h1>
+      <p>I work with healthcare and credit-card reporting: gathering requirements, writing Jira tickets, validating numbers with SQL, and checking outputs with business users before release.</p>
+      <div class="btns">
+        <a class="btn primary" id="resume-btn" href="#" target="_blank" rel="noopener">Download résumé</a>
+        <a class="btn ghost" href="#projects">See projects</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>30+</b><span>recurring SQL and Power BI reports at Sutherland</span></div>
+        <div class="stat"><b>About 5 hrs</b><span>saved each week through automation</span></div>
+        <div class="stat"><b>About 7</b><span>Jira tickets written every week</span></div>
+      </div>
+    </div>
+
+    <div class="check" id="work-sample">
+      <h2>How I check a report before release</h2>
+      <small>Fictional rows. Requirement: show approved provider counts for each state before the weekly KPI report goes out.</small>
+      <table>
+        <thead><tr><th>Check</th><th>Expected</th><th>Actual</th><th>Result</th></tr></thead>
+        <tbody>
+          <tr><td>Matching totals</td><td>1,250</td><td>1,250</td><td><span class="tag pass">Pass</span></td></tr>
+          <tr><td>Count mismatch</td><td>800</td><td>790</td><td><span class="tag fail">Fail</span> 10 missing providers</td></tr>
+          <tr><td>Missing state row</td><td>540</td><td>No row</td><td><span class="tag fail">Fail</span> Investigate row</td></tr>
+        </tbody>
+      </table>
+      <p class="meta" style="margin-top:10px">Each failure goes to the report owner. I confirm the corrected output before sign-off.</p>
+    </div>
+  </div>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <p class="lead">Built on public or synthetic data. No client data is used.</p>
+
+    <div class="card">
+      <h3>PulseForge: e-commerce funnel analytics</h3>
+      <p class="meta">Python, SQL, dbt, DuckDB, Streamlit, Power BI</p>
+      <p>PulseForge shows where shoppers drop out and whether the data behind the report can be trusted. I defined eight event types, built session-level KPIs, and added integrity and freshness checks.</p>
+      <div class="kpis">
+        <div><b>2,671</b>events</div>
+        <div><b>560</b>sessions</div>
+        <div><b>244</b>paid sessions (43.57%)</div>
+        <div><b>8 of 8</b>warehouse checks passed</div>
+      </div>
+      <p class="meta">Saved synthetic snapshot from 29 Nov 2026.</p>
+      <div class="links">
+        <a href="https://pulseforge-analytics.streamlit.app/" target="_blank" rel="noopener">Open live dashboard</a>
+        <a href="https://github.com/gurusumiran25/pulseforge" target="_blank" rel="noopener">View source on GitHub</a>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Claim Denial Intelligence Engine</h3>
+        <p class="meta">Python, BigQuery, LightGBM, SHAP</p>
+        <p>Building a claim denial prediction model and appeal assistant on healthcare claims data. Claims, labels and member-year tables are loaded into BigQuery, with CI on the repository.</p>
+        <div class="links"><a href="https://github.com/gurusumiran25/claim-denial-intelligence-engine" target="_blank" rel="noopener">View source on GitHub</a></div>
+      </div>
+      <div class="card">
+        <h3>Sales Performance Dashboard</h3>
+        <p class="meta">Power BI, Power Query, DAX, MySQL</p>
+        <p>Compares sales, profit, order count and quantity by region and customer type, with KPI cards, filters and slicers.</p>
+        <div class="links"><a href="https://github.com/gurusumiran25/Sales-Performance-Dashboard" target="_blank" rel="noopener">View source on GitHub</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <p class="lead">Business analysis, reporting and data quality across healthcare and credit-card operations.</p>
+
+    <div class="card">
+      <h3>Associate Business Analyst, Sutherland Healthcare Solutions</h3>
+      <p class="meta">Nov 2025 to Oct 2026, Hyderabad</p>
+      <p><b>Problem.</b> Recurring healthcare KPI reports took heavy manual effort, and state-level discrepancies had to be found before release.</p>
+      <ul>
+        <li>Owned 30+ recurring daily and weekly SQL and Power BI reports for the payer team, delivered to stakeholders and clients.</li>
+        <li>Wrote and optimized SQL to extract, validate and reconcile data, and cross-checked provider records in Excel.</li>
+        <li>Automated recurring reporting tasks, saving about 5 hours each week.</li>
+        <li>Ran user acceptance testing with business users and supported sign-off before release.</li>
+        <li>Turned stakeholder requirements into BRDs, FRDs and development specifications.</li>
+        <li>Converted requirements into about 7 Jira tickets every week using a Microsoft Azure app, and handed the ticket numbers to the development team, who worked on them in sprints.</li>
+        <li>Sent managers a weekly report of Jira tickets created, completed and pending, so client delivery stayed on track.</li>
+        <li>Received 8 appreciation emails from the Director, Healthcare Digital Engineering.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Intern (Data Analyst), Sutherland Healthcare Solutions</h3>
+      <p class="meta">Jun 2025 to Nov 2025</p>
+      <ul>
+        <li>Handled daily and weekly reports for the HDE Payer BLM team.</li>
+        <li>Built reusable report templates and visualizations for the team.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Process Associate (Apprentice), Genpact India Pvt. Ltd.</h3>
+      <p class="meta">Aug 2024 to Mar 2025, Hyderabad</p>
+      <p><b>Problem.</b> Credit-card revenue reports needed manual preparation, and records had to meet business requirements first.</p>
+      <ul>
+        <li>Validated credit-card records against business requirements in an internal tool before they fed revenue reports.</li>
+        <li>Checked revenue figures, prepared revenue generation reports, and built Power BI and Tableau views for trends.</li>
+        <li>Automated recurring report preparation, saving an estimated 3 hours of manual work per day.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="grid" style="margin-top:14px">
+      <div class="card"><h3>Business analysis</h3><span class="pill">Requirements gathering</span><span class="pill">BRD and FRD</span><span class="pill">Jira</span><span class="pill">Agile sprints</span><span class="pill">UAT</span><span class="pill">Stakeholder communication</span></div>
+      <div class="card"><h3>Data and BI</h3><span class="pill">SQL</span><span class="pill">Power BI and DAX</span><span class="pill">Power Query</span><span class="pill">Tableau</span><span class="pill">Advanced Excel</span><span class="pill">Python and Pandas</span></div>
+      <div class="card"><h3>Tools and cloud</h3><span class="pill">Microsoft Azure</span><span class="pill">BigQuery</span><span class="pill">dbt and DuckDB</span><span class="pill">GitHub Actions</span><span class="pill">Streamlit</span></div>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education and certifications</h2>
+    <div class="card" style="margin-top:14px">
+      <p><b>MCA (Online), Computer Science and Engineering</b>, Jain University, Bengaluru, 2024 to 2026</p>
+      <p><b>B.Sc. Information Technology</b>, Centurion University, Bhubaneswar, 2021 to 2024</p>
+      <ul>
+        <li>Microsoft Certified: Power BI Data Analyst Associate (PL-300), Nov 2026</li>
+        <li>IBM Data Analyst Professional Certificate, Nov 2026</li>
+        <li>freeCodeCamp: Data Analysis with Python, Dec 2026</li>
+        <li>Machine Learning A-Z: ML, DL, AI with AWS, Python and R (Udemy), Dec 2026</li>
+        <li>100 Days of Code: The Complete Python Pro Bootcamp (Udemy), Dec 2026</li>
+      </ul>
+    </div>
+  </section>
+
+</div>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p class="lead" style="margin-bottom:12px">Hyderabad, India. Open to relocate.</p>
+    <div class="links">
+      <a href="mailto:mgurusumiran25@gmail.com">mgurusumiran25@gmail.com</a>
+      <a href="https://www.linkedin.com/in/m-guru-sumiran-2a3a6a291" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/gurusumiran25" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* Change this one line whenever your resume link changes. */
+var RESUME_URL = "https://drive.google.com/drive/folders/1ZtQ7KkT2kglhB063BDt2od1q1IB-uCXv?usp=drive_link";
+document.getElementById("resume-btn").href = RESUME_URL;
+</script>
+</body>
+</html>
